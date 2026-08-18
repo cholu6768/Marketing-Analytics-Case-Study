@@ -1,3 +1,5 @@
+
+
 # DVD Rental Co - Marketing Analytics Case Study 💿
 
 > **This case study can be found in the [Serious SQL](https://www.datawithdanny.com) course made by [Danny Ma](https://www.linkedin.com/in/datawithdanny/).**
@@ -48,7 +50,7 @@ The marketing team need to recommend the 3 most popular films for each customer'
 
 For the requirement #3, the following insights are needed on the first category:
 
-**1.** How mny total films have they watched in their top category?
+**1.** How many total films have they watched in their top category?
 
 **2.** How many more films has the customer watched compared to the average DVD Rental Co customer?
 
